@@ -1,6 +1,6 @@
 ## 파일명 규칙 
 ```
-프로젝트명-[도메인/목적].md
+프로젝트명-[도메인/목적]
 
 homepick-proptech.md
 realtime-stock-service.md
