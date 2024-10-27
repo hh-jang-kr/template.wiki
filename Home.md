@@ -1,3 +1,19 @@
+## 파일명 규칙 
+```
+프로젝트명-[도메인/목적].md
+
+homepick-proptech.md
+realtime-stock-service.md
+community-mapping-service.md
+
+특징:
+
+프로젝트의 비즈니스 도메인이나 목적이 명확히 드러남
+실제 서비스임을 알 수 있음
+SEO와 검색에 용이
+```
+---
+
 # 🏠 HomePick - 실시간 아파트 매매가 분석 서비스
 
 ## 📋 프로젝트 개요
