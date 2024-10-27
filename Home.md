@@ -1,4 +1,4 @@
-## [네이버 코딩컨벤션](https://naver.github.io/hackday-conventions-java/#_%ED%8C%8C%EC%9D%BC_%EA%B3%B5%ED%86%B5_%EC%9A%94%EA%B1%B4)
+## [네이버 코딩 컨벤션](https://naver.github.io/hackday-conventions-java/#_%ED%8C%8C%EC%9D%BC_%EA%B3%B5%ED%86%B5_%EC%9A%94%EA%B1%B4)
 
 ## 파일명 규칙 
 ```
